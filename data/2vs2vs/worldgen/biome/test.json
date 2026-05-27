@@ -1,0 +1,29 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.8,
+  "downfall": 0.4,
+  "effects": {
+    "water_color": 4159231,
+    "grass_color": 9470285,
+    "foliage_color": 7777174
+  },
+  "spawners": {
+    "creature": [
+      { "type": "minecraft:sheep", "weight": 12, "minCount": 4, "maxCount": 4 },
+      { "type": "minecraft:pig", "weight": 10, "minCount": 4, "maxCount": 4 }
+    ],
+    "monster": []
+  },
+  "spawn_costs": {},
+  "carvers": [],
+"features": [
+    [], [], [], [], [], [],
+    [
+      "minecraft:trees_plains" 
+    ],
+    [], [], [],
+    [
+      "minecraft:patch_grass_plain"
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "type": "2vs2vs:overworld",
+    "generator": {
+        "type": "minecraft:noise",
+        "settings": "minecraft:overworld",
+        "biome_source": {
+            "type": "fixed",
+            "biome": "2vs2vs:dense_plains_2"
+        }
+    }
+}
